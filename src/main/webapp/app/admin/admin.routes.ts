@@ -32,6 +32,16 @@ const routes: Routes = [
     loadComponent: () => import('./tracker/tracker'),
     title: 'tracker.title',
   },
+  {
+    path: 'user-management',
+    title: 'userManagement.home.title',
+    loadChildren: () => import('../entities/admin/user-management/user-management.routes'),
+  },
+  {
+    path: 'authority',
+    title: 'jhipsterWebsocketSampleApplicationApp.adminAuthority.home.title',
+    loadChildren: () => import('../entities/admin/authority/authority.routes'),
+  },
   // jhipster-needle-add-admin-route - JHipster will add admin routes here
 ];
 
